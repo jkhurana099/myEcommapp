@@ -9,7 +9,7 @@ export function MSALInstanceFactory(): IPublicClientApplication {
     auth: {
       clientId: '925a9220-0082-4efe-a548-3af935fc9bfe', // Your Angular App's Client ID
       authority: 'https://login.microsoftonline.com/6bbe8edb-da12-46e4-98d8-382ea7c92442',
-      redirectUri: 'http://localhost:4200'
+      redirectUri: 'https://gentle-pebble-0220b2f00.3.azurestaticapps.net'
     },
     cache: {
       cacheLocation: 'sessionStorage'
