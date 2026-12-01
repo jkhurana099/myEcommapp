@@ -41,7 +41,7 @@ export const appConfig: ApplicationConfig = {
       }, {
         interactionType: InteractionType.Redirect,
         protectedResourceMap: new Map([
-          ['http://localhost:5294/api/', ['api://ba55993a-c451-4cf5-93a0-41c23edb094b/access_as_user']]
+          ['https://my-ecommerce-app-gkgvexcbcfbnavhf.centralindia-01.azurewebsites.net/api/', ['api://ba55993a-c451-4cf5-93a0-41c23edb094b/access_as_user']]
         ])
       })
     ),

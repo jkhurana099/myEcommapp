@@ -58,7 +58,7 @@ export class App implements OnInit {
           Authorization: `Bearer ${response.accessToken}`
         });
 
-        this.http.get('http://localhost:5294/api/product', { headers }).subscribe({
+        this.http.get('https://my-ecommerce-app-gkgvexcbcfbnavhf.centralindia-01.azurewebsites.net/api/product', { headers }).subscribe({
           next: (res) => console.log('API Response:', res),
           error: (err) => console.error('API Error:', err)
         });
